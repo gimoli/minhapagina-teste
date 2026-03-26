@@ -1,0 +1,75 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0f0f0f;
+  color: #ffffff;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Seções */
+section {
+  margin-bottom: 40px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #1a1a1a;
+}
+
+/* Títulos */
+h1 {
+  font-size: 32px;
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #ff4d6d;
+}
+
+/* Imagem de perfil */
+.perfil-imagem img {
+  width: 150px;
+  border-radius: 50%;
+}
+
+/* Layout da introdução */
+#introducao {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Links */
+a {
+  color: #ff4d6d;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Listas */
+ul, ol {
+  margin-left: 20px;
+}
+
+/* Botão */
+button {
+  background-color: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e04360;
+}
